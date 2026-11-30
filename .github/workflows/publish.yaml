@@ -17,7 +17,7 @@ jobs:
     environment: release
 
     steps:
-    - name: Trigger registration on sum.golang.org
+    - name: Trigger re-indexing on proxy.golang.org
       run: |
         repository=${{ github.repository }}
         tag=${{ github.event.release.tag_name }}
@@ -25,4 +25,4 @@ jobs:
           --max-time 30 \
           --retry 5 \
           --retry-max-time 300 \
-          https://sum.golang.org/lookup/github.com/${repository,,}@${tag}
+          https://proxy.golang.org/github.com/${repository,,}/@v/${tag}.info
