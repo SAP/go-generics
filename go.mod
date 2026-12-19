@@ -3,8 +3,8 @@ module github.com/sap/go-generics
 go 1.27.5
 
 require (
-	github.com/onsi/ginkgo/v2 v2.39.0
-	github.com/onsi/gomega v1.47.0
+	github.com/onsi/ginkgo/v2 v2.39.1
+	github.com/onsi/gomega v1.47.1
 )
 
 require (
